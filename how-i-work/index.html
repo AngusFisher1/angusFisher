@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I work · Angus Fisher</title>
+<meta name="description" content="Every feature in this lab goes through the same three steps. A problem comes in, I mock it up and put it in front of customers until it holds up, and then it goes to engineering with everything they need.">
+<meta property="og:title" content="From problem to handoff">
+<meta property="og:image" content="https://angusfisher1.github.io/angusFisher/img/og-card.jpg">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..700&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="../js/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="wordmark" href="../">Angus Fisher</a>
+    <span class="site-header__spacer"></span>
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="../#work">Work</a>
+      <a href="./" aria-current="page">How I work</a>
+      <a href="../#about">About</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+    <!-- TODO: point Resume at the resume PDF once it's ready -->
+    <a class="btn btn--primary btn--sm" href="../#contact">Resume</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 4h14M1 8h14M1 12h14" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+      Menu
+    </button>
+  </div>
+</header>
+
+<main id="main" class="wrap process">
+
+  <section class="process__hero" aria-labelledby="page-title">
+    <p class="lbl rise">Prototype lab · How I work</p>
+    <h1 id="page-title" class="rise" style="animation-delay: 80ms">From problem to handoff</h1>
+    <p class="process__lede rise" style="animation-delay: 160ms">Every feature in this lab goes through the same three steps. A problem comes in, I mock it up and put it in front of customers until it holds up, and then it goes to engineering with everything they need.</p>
+  </section>
+
+  <figure class="qchart rise" style="animation-delay: 240ms">
+    <figcaption class="qchart__head"><b>Retainage release · open questions over time</b><span class="num">Nov 10 → Dec 9 · example feature</span></figcaption>
+    <svg viewBox="0 0 1200 300" role="img" aria-label="Open questions fall from 14 to 2 as the feature moves from problem to handoff">
+      <g stroke="#e3e6ea" stroke-width="1"><path d="M0 40H1200M0 120H1200M0 200H1200M0 280H1200"/></g>
+      <g font-family="Archivo, sans-serif" font-size="12" fill="#5d6470"><text x="0" y="34">14</text><text x="0" y="274">0</text></g>
+      <path class="carea" d="M40 40 L300 70 L520 110 L700 200 L900 240 L1160 264 L1160 280 L40 280Z" fill="#00a36c" opacity="0.1"/>
+      <path class="cln" pathLength="1" d="M40 40 L300 70 L520 110 L700 200 L900 240 L1160 264" fill="none" stroke="#00a36c" stroke-width="4" stroke-linejoin="round"/>
+      <circle class="pt" cx="40" cy="40" r="7" fill="#101214" style="animation-delay: 400ms"/>
+      <circle class="pt" cx="300" cy="70" r="7" fill="#101214" style="animation-delay: 900ms"/>
+      <circle class="pt" cx="700" cy="200" r="7" fill="#101214" style="animation-delay: 1600ms"/>
+      <circle class="pt" cx="1160" cy="264" r="9" fill="#00a36c" stroke="#ffffff" stroke-width="3" style="animation-delay: 2500ms"/>
+    </svg>
+    <div class="milestones">
+      <div class="tg" style="animation-delay: 500ms"><b>1 · Problem in</b><span>14 open questions</span></div>
+      <div class="tg" style="animation-delay: 1000ms"><b>2 · First mock</b><span>v0.1.0, states as links</span></div>
+      <div class="tg" style="animation-delay: 1700ms"><b>Customer sessions</b><span>Holdback added in v0.2.0</span></div>
+      <div class="tg" style="animation-delay: 2600ms"><b>3 · Handed off</b><span>2 left, both owned</span></div>
+    </div>
+  </figure>
+  <ul class="chips" aria-label="Skills" style="list-style: none; padding: 0">
+    <li class="chip">Discovery</li><li class="chip">Prototyping</li><li class="chip">Customer validation</li><li class="chip">Spec writing</li><li class="chip">QA design</li>
+  </ul>
+
+  <section class="stages" aria-label="The three steps">
+
+    <div class="stage">
+      <div class="stage__text">
+        <span class="stage__n" aria-hidden="true">01</span>
+        <h2>A problem comes in</h2>
+        <p>It might be a support pattern, a customer call or a gap in the product. Before anything gets drawn, I write it down as one problem: who's stuck, on what, and what it costs them.</p>
+        <div class="stage__out"><span class="lbl">What comes out</span><span class="tag">Problem statement</span><span class="tag">Who to show it to</span></div>
+      </div>
+      <div class="stage__art" aria-hidden="true">
+        <span class="cv" style="--dx: -110px; --dy: -50px; animation-delay: 0s">SUPPORT TICKET</span>
+        <span class="cv" style="--dx: 110px; --dy: -50px; animation-delay: .2s">CUSTOMER CALL</span>
+        <span class="cv" style="--dx: 0px; --dy: 60px; animation-delay: .4s">PRODUCT GAP</span>
+        <span class="ps">One problem, written down</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage__text">
+        <span class="stage__n" aria-hidden="true">02</span>
+        <h2>Mock it up, show customers</h2>
+        <p>I build a working mock on realistic data, with every state reachable by a link. Then I put it in front of the customers who raised the problem. What they say goes straight back into the mock, and the version goes up.</p>
+        <div class="stage__out"><span class="lbl">What comes out</span>
+          <!-- TODO: Groundwork lab prototype URL (comp: Prototype page). Not built in this repo. -->
+          <a class="tag" href="#todo-groundwork-lab" data-todo>Clickable prototype ↗</a><span class="tag">States as links</span><span class="tag">Changelog of what changed</span></div>
+      </div>
+      <div class="stage__art stage__art--proto" aria-hidden="true">
+        <div class="proto-bar"><b>Prototype</b><span class="pls"><span class="pl" style="animation-delay: 0s">1</span><span class="pl" style="animation-delay: -4.5s">2</span><span class="pl" style="animation-delay: -3s">3</span><span class="pl" style="animation-delay: -1.5s">4</span></span></div>
+        <div class="qb qb--ask" style="animation-delay: 0s">"Where do I see what's still held?"</div>
+        <div class="qb qb--yes" style="animation-delay: .8s">"That's the screen I'd use."</div>
+        <div class="proto-foot"><span>CUSTOMER SESSION</span><span class="qb" style="animation-delay: 1.6s">v0.1.1 → v0.2.0</span></div>
+      </div>
+    </div>
+
+    <div class="gate-row">
+      <div class="gate">
+        <h3>The gate · ready for engineering when</h3>
+        <ul>
+          <li><span class="tk" aria-hidden="true" style="animation-delay: 0s">✓</span><span>Customers can finish the task in the mock without help.</span></li>
+          <li><span class="tk" aria-hidden="true" style="animation-delay: .5s">✓</span><span>Every edge case has a state, and every state has a link.</span></li>
+          <li><span class="tk" aria-hidden="true" style="animation-delay: 1s">✓</span><span>Every open question has an owner.</span></li>
+        </ul>
+      </div>
+      <div class="loopback">
+        <svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true" style="flex: none"><path class="dash" d="M52 30H14a10 10 0 0 1 0-20h30" fill="none" stroke="#00875a" stroke-width="2"/><path d="M40 4l6 6-6 6" fill="none" stroke="#00875a" stroke-width="2"/></svg>
+        <p>Doesn't hold up? It goes back to the mock, not to engineering.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage__text">
+        <span class="stage__n" aria-hidden="true">03</span>
+        <h2>Hand off to engineering</h2>
+        <p>The handoff ships with the prototype: numbered acceptance criteria, every state as a link, QA scenarios mapped to each criterion, the data shapes and the exact copy. Engineering builds from the same source QA tests against.</p>
+        <div class="stage__out"><span class="lbl">What comes out</span>
+          <!-- TODO: Groundwork lab handoff and QA URLs (comp: Handoff and QA pages). Not built in this repo. -->
+          <a class="tag" href="#todo-groundwork-lab" data-todo>Versioned handoff ↗</a><a class="tag" href="#todo-groundwork-lab" data-todo>QA scenarios ↗</a></div>
+      </div>
+      <div class="stage__art stage__art--handoff" aria-hidden="true">
+        <div class="handoff-doc">
+          <div class="handoff-doc__title">HANDOFF · v0.2.1</div>
+          <div><span class="tk" style="animation-delay: 0s">✓</span>Acceptance criteria</div>
+          <div><span class="tk" style="animation-delay: .4s">✓</span>States as links</div>
+          <div><span class="tk" style="animation-delay: .8s">✓</span>QA scenarios</div>
+          <div><span class="tk" style="animation-delay: 1.2s">✓</span>Data and copy</div>
+        </div>
+        <svg width="44" height="20" viewBox="0 0 44 20" style="flex: none"><path class="dash" d="M2 10H36" fill="none" stroke="#00875a" stroke-width="2"/><path d="M32 4l7 6-7 6" fill="none" stroke="#00875a" stroke-width="2"/></svg>
+        <div class="dev">DEV</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline" aria-labelledby="timeline-title">
+    <div class="timeline__head">
+      <h2 id="timeline-title">One feature, start to finish</h2>
+      <!-- TODO: Groundwork lab prototype URL (comp: Prototype page). Not built in this repo. -->
+      <a href="#todo-groundwork-lab" data-todo>Retainage release · GW-124 →</a>
+    </div>
+    <div class="timeline__track">
+      <div class="timeline__line" aria-hidden="true"></div>
+      <ol>
+        <li class="rise" style="animation-delay: 200ms"><span class="dot dot--open" aria-hidden="true"></span><span class="when">NOV 10</span><b>Problem written down</b><span>Contractors can't request earned retainage in the product.</span></li>
+        <li class="rise" style="animation-delay: 350ms"><span class="dot" aria-hidden="true"></span><span class="when">NOV 14 · v0.1.0</span><b>First mock</b><span>Line by line, confirm and submitted states.</span></li>
+        <li class="rise" style="animation-delay: 500ms"><span class="dot" aria-hidden="true"></span><span class="when">NOV 18–20</span><b>Customer sessions</b><span>Contractors asked to release everything near the end of a job, minus a punch-list holdback.</span></li>
+        <li class="rise" style="animation-delay: 650ms"><span class="dot" aria-hidden="true"></span><span class="when">DEC 2 · v0.2.0</span><b>Mock updated</b><span>Substantial completion mode and holdback field added.</span></li>
+        <li class="rise" style="animation-delay: 800ms"><span class="dot dot--done" aria-hidden="true"></span><span class="when">DEC 9 · v0.2.1</span><b>Handed off</b><span>Nine acceptance criteria, six states, nine QA scenarios.</span></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__row">
+    <span class="lbl">Angus Fisher · Product Manager</span>
+    <nav aria-label="Footer">
+      <a href="../#work">Work</a>
+      <a href="./">How I work</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

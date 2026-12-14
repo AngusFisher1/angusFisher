@@ -583,6 +583,7 @@ a.tag:hover { background: var(--green-hover); color: #fff; }
 .timeline li span:last-child { font-size: 14px; color: var(--ink-2); }
 @media (max-width: 760px) {
   .timeline__line { display: none; }
+  .timeline__head a { min-height: 44px; display: inline-flex; align-items: center; }
   .timeline__track { padding-top: 0; }
   .timeline ol { gap: 0; }
   .timeline li { padding: 14px 0 14px 18px; border-left: 2px solid var(--ink); position: relative; }
