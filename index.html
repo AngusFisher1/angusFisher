@@ -3,432 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-<title>Angus Fisher, Product Manager</title>
-<meta name="description" content="Product manager who ships AI products end to end: intent taxonomy, knowledge structure, working prototype, and the feedback loop that tells you whether it landed.">
+<title>Angus Fisher · Product manager</title>
+<meta name="description" content="Five years in B2B SaaS, from customer support to product. I take AI features from business case to rollout, and I put working prototypes in front of customers before engineering commits to a build.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://angusfisher1.github.io/angusFisher/">
-<meta property="og:title" content="Angus Fisher, Product Manager">
-<meta property="og:description" content="Product manager who ships AI products end to end: intent taxonomy, knowledge structure, working prototype, and the feedback loop that tells you whether it landed.">
+<meta property="og:title" content="Angus Fisher · Product manager">
+<meta property="og:description" content="I'm a product manager who builds the prototype first.">
 <meta property="og:image" content="https://angusfisher1.github.io/angusFisher/img/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Angus Fisher, Product Manager">
-<meta name="twitter:description" content="Product manager who ships AI products end to end: intent taxonomy, knowledge structure, working prototype, and the feedback loop that tells you whether it landed.">
-<meta name="twitter:image" content="https://angusfisher1.github.io/angusFisher/img/og-card.jpg">
-<link rel="stylesheet" href="css/design-system.css">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..700&display=swap">
 <link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="js/nav.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav site-header">
-  <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-  <span class="nav-brand">Angus Fisher</span>
-  <div class="nav-links">
-    <a href="#case-pay-app" data-nav>Pay applications</a>
-    <a href="#case-doc-intelligence" data-nav>Document extraction</a>
-    <a href="#case-support-agent" data-nav>Support agent</a>
-    <a href="#case-paysimple" data-nav>PaySimple</a>
-    <a href="#beacon" data-nav>Beacon</a>
-    <a href="#how-i-work" data-nav>How I work</a>
-    <a href="#background" data-nav>Background</a>
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="wordmark" href="./">Angus Fisher</a>
+    <span class="site-header__spacer"></span>
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="how-i-work/">How I work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <!-- TODO: point Resume at the resume PDF once it's ready (comp links it to #contact) -->
+    <a class="btn btn--primary btn--sm" href="#contact">Resume</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 4h14M1 8h14M1 12h14" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+      Menu
+    </button>
   </div>
-  <button class="cmdk-trigger" id="cmdk-trigger" type="button" aria-haspopup="dialog">⌘K</button>
-  <a class="btn btn-primary btn-link nav-email" href="mailto:anguswfisher@gmail.com">Email</a>
-</nav>
+</header>
 
-<section class="hero">
-  <div class="hero__grid">
+<main id="main" class="wrap home">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="lbl up">Product manager · B2B SaaS · AI features</p>
+    <h1 id="hero-title" class="wide up" style="animation-delay: 80ms">I'm a product manager who builds the prototype first.</h1>
+    <p class="hero__lede up" style="animation-delay: 160ms">Five years in B2B SaaS, from customer support to product. I take AI features from business case to rollout, and I put working prototypes in front of customers before engineering commits to a build.</p>
+    <div class="hero__actions up" style="animation-delay: 240ms">
+      <a class="btn btn--primary" href="case-studies/document-intelligence/">Read the case study <span class="go" aria-hidden="true">→</span></a>
+      <!-- TODO: Groundwork lab prototype URL (comp: Prototype page). Not built in this repo. -->
+      <a class="btn" href="#todo-groundwork-lab" data-todo>Try a working prototype</a>
+    </div>
+    <dl class="facts up" style="animation-delay: 320ms">
+      <!-- TODO: fill in target role -->
+      <div><dt class="lbl">Looking for</dt><dd><span class="ph">[TARGET ROLE, e.g. AI product manager]</span></dd></div>
+      <div><dt class="lbl">Based in</dt><dd>Massachusetts</dd></div>
+      <div><dt class="lbl">Background</dt><dd>Computer science, support, analytics</dd></div>
+    </dl>
+  </section>
+
+  <figure class="chart-card">
+    <figcaption class="chart-card__head"><b>How I got here</b><span class="lbl num">2021 → now</span></figcaption>
+    <svg viewBox="0 0 1100 200" role="img" aria-label="Career path: customer support, then product analyst, then product manager, then AI features">
+      <g stroke="#e3e6ea" stroke-width="1"><path d="M0 40H1100M0 100H1100M0 160H1100"/></g>
+      <path class="ln" pathLength="1" d="M30 170 H260 V125 H520 V80 H800 V35 H1070" fill="none" stroke="#00a36c" stroke-width="4" stroke-linejoin="round"/>
+      <circle class="pt" cx="30" cy="170" r="7" fill="#101214" style="animation-delay: 500ms"/>
+      <circle class="pt" cx="260" cy="125" r="7" fill="#101214" style="animation-delay: 1000ms"/>
+      <circle class="pt" cx="520" cy="80" r="7" fill="#101214" style="animation-delay: 1500ms"/>
+      <circle class="pt" cx="1070" cy="35" r="9" fill="#00a36c" stroke="#ffffff" stroke-width="3" style="animation-delay: 2400ms"/>
+    </svg>
+    <div class="career-labels">
+      <div class="tg" style="animation-delay: 600ms"><b>Customer support</b><span>Learned the product from the people stuck on it</span></div>
+      <div class="tg" style="animation-delay: 1100ms"><b>Product analyst</b><span>Turned support patterns into data</span></div>
+      <div class="tg" style="animation-delay: 1600ms"><b>Product manager</b><span>Owned features end to end</span></div>
+      <div class="tg" style="animation-delay: 2500ms"><b>AI features</b><span>Document extraction, a support chatbot</span></div>
+    </div>
+  </figure>
+
+  <section id="work" class="work" aria-labelledby="work-title">
+    <div class="section-head"><h2 id="work-title" class="h2-display">Selected work</h2><span class="lbl">Start here</span></div>
+
+    <div class="card-grid">
+      <a class="card" href="case-studies/document-intelligence/">
+        <div class="card__art card__art--ink" aria-hidden="true"><span class="lbl" style="color: var(--green-on-dark)">Case study · AI</span><span class="card__art-title wide">PDF in,<br>live project out</span></div>
+        <div class="card__body">
+          <h3>Turning finalized PDFs back into live projects</h3>
+          <p>Led an AI document extraction feature at AIA Contract Documents, from the business case to rollout.</p>
+          <span class="card__cta">Read the case study <span class="go" aria-hidden="true">→</span></span>
+        </div>
+      </a>
+      <!-- TODO: Groundwork lab prototype URL (comp: Prototype page). Not built in this repo. -->
+      <a class="card" href="#todo-groundwork-lab" data-todo>
+        <div class="card__art card__art--soft" aria-hidden="true"><span class="lbl" style="color: var(--green-hover)">Working prototype</span><span class="steps"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></span></div>
+        <div class="card__body">
+          <h3>A prototype QA can actually test</h3>
+          <p>Every state is a link, every QA scenario maps to an acceptance criterion, and you can force a failure on purpose.</p>
+          <span class="card__cta">Try it <span class="go" aria-hidden="true">→</span></span>
+        </div>
+      </a>
+      <a class="card" href="how-i-work/">
+        <div class="card__art card__art--plain" aria-hidden="true"><span class="lbl">Process</span><svg viewBox="0 0 300 80" style="width: 100%; height: 80px"><path d="M6 12 L90 20 L160 34 L210 60 L294 72" fill="none" stroke="#00a36c" stroke-width="4" stroke-linejoin="round"/><circle cx="6" cy="12" r="5" fill="#101214"/><circle cx="294" cy="72" r="6" fill="#00a36c"/></svg></div>
+        <div class="card__body">
+          <h3>From problem to handoff</h3>
+          <p>How a problem becomes a mock customers have validated, and then a handoff engineering can build from.</p>
+          <span class="card__cta">See how I work <span class="go" aria-hidden="true">→</span></span>
+        </div>
+      </a>
+    </div>
+
+    <div class="work-list">
+      <!-- TODO: Groundwork lab URL (comp: Main page). Not built in this repo. -->
+      <a href="#todo-groundwork-lab" data-todo><b>Groundwork UI lab</b><span class="work-list__desc">The billing prototype and the lab behind these features, on fictional data.</span><span class="work-list__cta">Open <span class="go" aria-hidden="true">→</span></span></a>
+      <a href="case-studies/support-chatbot/"><b>AI support chatbot</b><span class="work-list__desc">An internal support assistant built in Microsoft Copilot Studio.</span><span class="work-list__cta">Open <span class="go" aria-hidden="true">→</span></span></a>
+      <a href="case-studies/beacon/"><b>Beacon</b><span class="work-list__desc">A student learning dashboard prototype.</span><span class="work-list__cta">Open <span class="go" aria-hidden="true">→</span></span></a>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <h2 id="about-title" class="h2-display">About</h2>
+    <div class="about__body">
+      <p>I started in customer support, moved into product analytics and then product management, all at the same company. That path is why I start with the people who are stuck, and why I'd rather show a customer a working mock than a slide.</p>
+      <p>I studied computer science and still build: Python, TypeScript, React and SQL, plus AI tooling like Copilot Studio and Claude. Before product, I coached throwers at the elite and Olympic level.</p>
+      <ul class="chips" aria-label="Skills" style="list-style: none; padding: 6px 0 0">
+        <li class="chip">Discovery</li><li class="chip">Prototyping</li><li class="chip">Customer validation</li><li class="chip">Spec writing</li><li class="chip">QA design</li><li class="chip chip--tool">AI features</li><li class="chip chip--tool">Python</li><li class="chip chip--tool">TypeScript</li><li class="chip chip--tool">SQL</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
     <div>
-      <p class="hero__badge">AI Products</p>
-      <h1 class="hero__title">
-        <span>I prototype the idea before I lock the spec.</span>
-      </h1>
-      <p class="hero__lede">
-        Five years in B2B SaaS: support, then analyst, then PM. I ship AI products end to end for AI-native teams, and for construction, AEC, and legal tech, where the documents are the product.
-      </p>
-      <div class="hero__actions">
-        <a class="btn btn-primary btn-link" href="https://angusfisher1.github.io/beacon/" target="_blank" rel="noopener">Open the Beacon prototype</a>
-      </div>
-      <p class="hero__links">
-        <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://www.linkedin.com/in/anguswfisher" target="_blank" rel="noopener">LinkedIn</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://github.com/AngusFisher1" target="_blank" rel="noopener">GitHub</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://github.com/anguswfisher/paysimple" target="_blank" rel="noopener">PaySimple code</a>
-        <span aria-hidden="true">·</span>
-        <a href="mailto:anguswfisher@gmail.com">Email</a>
-      </p>
+      <h2 id="contact-title">Let's talk.</h2>
+      <p>The fastest way to reach me is email.</p>
     </div>
-    <div class="hero__photo">
-      <img src="img/headshot.jpg" alt="Angus Fisher smiling in a navy blazer, studio headshot" width="1100" height="1650">
+    <div class="contact__actions">
+      <!-- TODO: replace with mailto: link and real address -->
+      <a class="btn btn--accent" href="#contact"><span class="ph">[EMAIL]</span></a>
+      <!-- TODO: replace with LinkedIn profile URL -->
+      <a class="btn btn--on-dark" href="#contact"><span class="ph">[LINKEDIN]</span></a>
+      <!-- TODO: replace with resume PDF path -->
+      <a class="btn btn--on-dark" href="#contact"><span class="ph">[RESUME PDF]</span></a>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- TODO: confirm the exact comparison window (per month, per release, per quarter)
-     and the system the incident counts came from, then name the window in the
-     outcome paragraph instead of "equivalent periods". -->
-<p class="status-line container">
-  <span class="status-dot" aria-hidden="true"></span>
-  Incidents on the pay application calculation flow fell <strong class="count-up" data-target="92" data-suffix="%">92%</strong> after the <a href="#case-pay-app">rebuild</a>, and input efficiency rose 32% over the same period.
-</p>
-
-<section id="case-pay-app" class="deploy-card">
-  <div class="deploy-card__head">
-    <span class="badge badge--shipped">● Shipped</span>
-    <span class="deploy-card__id">Case 01</span>
-  </div>
-  <h2 class="deploy-card__title">Pay application rebuild</h2>
-  <p class="deploy-card__meta">
-    <span>Role: <strong>Owner, end to end</strong></span>
-    <span>Outcome: <strong>-92% incidents on that flow &middot; +32% input speed</strong></span>
-  </p>
-
-  <div class="deploy-card__split">
-    <div class="deploy-card__body">
-      <details class="log">
-        <summary>Problem</summary>
-        <p>Pay applications move money between parties on a construction project, and the calculation logic behind them was producing customer-facing errors. The input flow was slow enough that people made mistakes upstream of the math. I led the rebuild end to end and instrumented both incident volume and input efficiency before shipping, so I'd know whether the fix actually worked.</p>
-      </details>
-
-      <div class="log log--out">
-        <p class="log__prompt">Outcome</p>
-        <p class="log__output">Customer-reported incidents tagged to the calculation flow fell <strong>92%</strong> comparing equivalent periods before and after release. Input efficiency improved <strong>32%</strong> over the same window. I tracked both on purpose, because incident volume on its own falls just as easily when people quietly abandon a workflow, and a defect count with no usage number next to it does not tell you which one happened.</p>
-      </div>
-    </div>
-
-    <div class="diagram-panel">
-      <div class="diagram-panel__sweep" data-anim></div>
-      <div class="diagram-panel__head">
-        <span class="diagram-panel__label">Before / after</span>
-        <span class="diagram-panel__fig">fig.01</span>
-      </div>
-      <div class="diagram-bars">
-        <div class="diagram-bar-group">
-          <div class="diagram-bar-row"><span>incidents &middot; before</span><span class="baseline">baseline</span></div>
-          <div class="diagram-bar-track"><div class="diagram-bar-fill diagram-bar-fill--base" data-anim style="--w:100%"></div></div>
-          <div class="diagram-bar-row"><span>incidents &middot; after</span><strong data-count data-to="-92" data-prefix="&minus;" data-suffix="%">&minus;92%</strong></div>
-          <div class="diagram-bar-track">
-            <div class="diagram-bar-fill diagram-bar-fill--accent" data-anim style="--w:8%"></div>
-            <div class="diagram-bar-shine" data-loop></div>
-          </div>
-        </div>
-        <div class="diagram-bar-divider"></div>
-        <div class="diagram-bar-group">
-          <div class="diagram-bar-row"><span>input speed &middot; before</span><span class="baseline">baseline</span></div>
-          <div class="diagram-bar-track"><div class="diagram-bar-fill diagram-bar-fill--base" data-anim style="--w:76%"></div></div>
-          <div class="diagram-bar-row"><span>input speed &middot; after</span><strong data-count data-to="32" data-prefix="+" data-suffix="%">+32%</strong></div>
-          <div class="diagram-bar-track">
-            <div class="diagram-bar-fill diagram-bar-fill--accent" data-anim style="--w:100%"></div>
-            <div class="diagram-bar-shine" data-loop></div>
-          </div>
-        </div>
-        <p class="diagram-caption" data-anim>Both tracked on purpose. Incident volume alone falls when a workflow is abandoned.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="case-doc-intelligence" class="deploy-card">
-  <div class="deploy-card__head">
-    <span class="badge badge--shipped">● Shipped</span>
-    <span class="deploy-card__id">Case 02</span>
-  </div>
-  <h2 class="deploy-card__title">Document extraction for migration</h2>
-  <p class="deploy-card__meta">
-    <span>Role: <strong>Owner, end to end</strong></span>
-    <span>Context: <strong>production AI, regulated document domain</strong></span>
-  </p>
-
-  <div class="deploy-card__split">
-    <div class="deploy-card__body">
-      <details class="log">
-        <summary>Problem</summary>
-        <p>Finalized PDFs in our legacy product stored no structured field values. That did not make migration slow, it made it impossible: a customer moving to the newer platform mid-project had to re-key everything by hand, so most of them refused to move at all. I wrote the business case, evaluated OCR and custom PDF parsing against trained extraction models, and chose Azure Document Intelligence because OCR alone could not hold accuracy on documents where the numbers matter financially.</p>
-      </details>
-
-      <div class="log log--out">
-        <p class="log__prompt">Outcome</p>
-        <p class="log__output">A capability that was previously impossible shipped to production. I set the model strategy, one trained model per form family rather than one generalized model, on accuracy and maintainability grounds, and owned model promotion across environments, feature-flag rollout, and QA validation. The decision I would defend hardest is a cut: project team fields extracted inconsistently because a model trained on narrow layouts degrades when the layout drifts, so I removed them from extraction and left them user-editable. More training was not going to buy the customer anything they could feel.</p>
-      </div>
-    </div>
-
-    <div class="diagram-panel">
-      <div class="diagram-panel__sweep" data-anim></div>
-      <div class="diagram-panel__head">
-        <span class="diagram-panel__label">Extraction pipeline</span>
-        <span class="diagram-panel__fig">fig.02</span>
-      </div>
-      <div class="diagram-flow">
-        <div class="diagram-node" data-anim>legacy PDF <span class="sub">&middot; no stored field values</span></div>
-        <div class="diagram-connector">
-          <div class="diagram-connector__line" data-anim></div>
-          <div class="diagram-connector__dot" data-loop></div>
-        </div>
-        <div class="diagram-node diagram-node--accent" data-anim>
-          <div class="diagram-node__title">Azure Document Intelligence</div>
-          <div class="diagram-node__tags">
-            <span class="diagram-tag" data-loop>model &middot; form family A</span>
-            <span class="diagram-tag" data-loop>B</span>
-            <span class="diagram-tag" data-loop>C</span>
-          </div>
-        </div>
-        <div class="diagram-connector">
-          <div class="diagram-connector__line" data-anim></div>
-          <div class="diagram-connector__dot" data-loop></div>
-        </div>
-        <div class="diagram-node" data-anim>structured fields <span class="sub">&rarr; new platform</span></div>
-        <div class="diagram-cut" data-anim><strong>cut:</strong> project team fields, left user-editable</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="case-support-agent" class="deploy-card">
-  <div class="deploy-card__head">
-    <span class="badge badge--internal">● Internal</span>
-    <span class="deploy-card__id">Case 03</span>
-  </div>
-  <h2 class="deploy-card__title">Internal AI support agent</h2>
-  <p class="deploy-card__meta">
-    <span>Role: <strong>Owner, end to end</strong></span>
-    <span>Context: <strong>regulated document domain, B2B SaaS</strong></span>
-  </p>
-
-  <div class="taxonomy">
-    <div class="table-scroll">
-      <table class="table">
-        <thead>
-          <tr><th>Intent type</th><th>Source of truth</th><th>Resolution path</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>High-volume factual questions</td><td>One owned policy source</td><td>Self-serve, cited</td></tr>
-          <tr><td>Scope questions (which one applies)</td><td>Curated decision guide</td><td>Guided, scope-bounded</td></tr>
-          <tr><td>Account and access questions</td><td>Support knowledge base</td><td>Self-serve; exceptions escalate</td></tr>
-          <tr><td>Requires legal interpretation</td><td>None, by design</td><td>Explicit refusal → human</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="deploy-card__split">
-    <div class="deploy-card__body">
-      <details class="log">
-        <summary>Problem</summary>
-        <p>Support agents were the search interface for questions the documentation already answered. The same forty or so questions arrived in a hundred phrasings, and every repeat pulled a subject matter expert away from work only they could do. I clustered a real ticket sample by what the resolution actually required, wrote the refusal path for anything needing legal interpretation, and ran a weekly triage on what the taxonomy didn't yet cover.</p>
-      </details>
-
-      <div class="log log--out">
-        <p class="log__prompt">Outcome</p>
-        <p class="log__output">No shareable numbers on this one. What matters more: an agent that's confidently wrong costs more than one that defers. Before launch, I wanted "correct" defined, and every refusal written as deliberately as every answer.</p>
-      </div>
-    </div>
-
-    <div class="diagram-panel">
-      <div class="diagram-panel__sweep" data-anim></div>
-      <div class="diagram-panel__head">
-        <span class="diagram-panel__label">Intent routing</span>
-        <span class="diagram-panel__fig">fig.03</span>
-      </div>
-      <div class="diagram-route">
-        <span class="diagram-route__header">Intent</span>
-        <span></span>
-        <span class="diagram-route__header">Resolution path</span>
-
-        <div class="diagram-route-cell" data-anim>how-to</div>
-        <div class="diagram-route-connector"><div class="diagram-route-connector__dot" data-loop></div></div>
-        <div class="diagram-route-cell diagram-route-cell--accent" data-anim>answer from docs</div>
-
-        <div class="diagram-route-cell" data-anim>config / settings</div>
-        <div class="diagram-route-connector"><div class="diagram-route-connector__dot" data-loop></div></div>
-        <div class="diagram-route-cell diagram-route-cell--accent" data-anim>answer from docs</div>
-
-        <div class="diagram-route-cell" data-anim>account / billing</div>
-        <div class="diagram-route-connector diagram-route-connector--dim"><div class="diagram-route-connector__dot diagram-route-connector__dot--dim" data-loop></div></div>
-        <div class="diagram-route-cell diagram-route-cell--dashed" data-anim>defer to human</div>
-
-        <div class="diagram-route-cell" data-anim>unmatched</div>
-        <div class="diagram-route-connector diagram-route-connector--dim"><div class="diagram-route-connector__dot diagram-route-connector__dot--dim" data-loop></div></div>
-        <div class="diagram-route-cell diagram-route-cell--dashed" data-anim>defer to human</div>
-      </div>
-      <p class="diagram-caption" data-anim>No path answers without a source. Deferral is a designed outcome, not a failure state.</p>
-    </div>
-  </div>
-</section>
-
-<section id="case-paysimple" class="deploy-card">
-  <div class="deploy-card__head">
-    <span class="badge badge--demo">● Demo</span>
-    <span class="deploy-card__id">Case 04</span>
-  </div>
-  <h2 class="deploy-card__title">PaySimple</h2>
-  <p class="deploy-card__meta">
-    <span>Role: <strong>Solo build</strong></span>
-    <span>Stack: <strong>Next.js 14, TypeScript, Claude API (structured outputs), Supabase (row-level security), Vercel</strong></span>
-  </p>
-
-  <div class="deploy-card__split">
-    <div class="deploy-card__body">
-      <details class="log">
-        <summary>Problem</summary>
-        <p>Contractors pull payment terms out of contracts by hand, rebuild the schedule in a spreadsheet, and carry compliance risk they can't easily see: retainage release conditions, pay-when-paid versus pay-if-paid clauses, prompt payment law that varies by state. Generic payment software doesn't speak that language, because it wasn't built for construction contracts specifically.</p>
-        <p>Solo build, product and engineering both. The pipeline reads an uploaded contract, identifies the agreement type, and extracts payment terms and key dates using the Claude API, not a template matcher or a regex pass over the PDF text. Extracted terms feed a payment schedule that accounts for progress draws, retainage, and lien waivers, then flow into a pay application workflow with line-item management and the calculations that go with it. A compliance layer checks for the clauses that actually cause payment disputes: pay-when-paid versus pay-if-paid language, retainage triggers, completion dependencies, and state prompt payment law.</p>
-      </details>
-
-      <div class="log log--out">
-        <p class="log__prompt">Outcome</p>
-        <p class="log__output">This is a seeded demo, not a shipped product. It's seeded with a full sample contractor's book of work rather than real data, so you can click through a contract, a schedule, and a pay application without creating an account. The extraction pipeline, the schedule logic, and the compliance checks are all real and running; the audit trail around corrected drafts is what took the longest to get right.</p>
-      </div>
-
-      <p class="deploy-card__links">
-        <a class="btn btn-secondary btn-link" href="https://anguswfisher.github.io/paysimple/" target="_blank" rel="noopener">View the build</a>
-        <a class="btn btn-secondary btn-link" href="https://github.com/anguswfisher/paysimple" target="_blank" rel="noopener">Repository (github.com/anguswfisher)</a>
-      </p>
-    </div>
-
-    <div class="diagram-panel">
-      <div class="diagram-panel__sweep" data-anim></div>
-      <div class="diagram-panel__head">
-        <span class="diagram-panel__label">Contract &rarr; schedule</span>
-        <span class="diagram-panel__fig">fig.04</span>
-      </div>
-      <div class="diagram-flow">
-        <div class="diagram-node" data-anim>contract <span class="sub">&middot; PDF</span></div>
-        <div class="diagram-connector">
-          <div class="diagram-connector__line" data-anim></div>
-          <div class="diagram-connector__dot" data-loop></div>
-        </div>
-        <div class="diagram-node diagram-node--accent" data-anim>
-          <div class="diagram-node__title">extracted terms <span class="sub">&middot; structured output</span></div>
-          <div class="diagram-node__lines">
-            <span data-anim>retainage 10% &middot; release on substantial completion</span>
-            <span data-anim>pay-when-paid &middot; 30 days</span>
-            <span data-anim>conditional lien waiver required</span>
-          </div>
-        </div>
-        <div class="diagram-connector">
-          <div class="diagram-connector__line" data-anim></div>
-          <div class="diagram-connector__dot" data-loop></div>
-        </div>
-        <div class="diagram-node" data-anim>payment schedule <span class="sub">&middot; generated</span></div>
-        <div class="diagram-connector">
-          <div class="diagram-connector__line" data-anim></div>
-        </div>
-        <div class="diagram-flags">
-          <span class="diagram-flag" data-anim>risk flag &middot; waiver missing</span>
-          <span class="diagram-flag" data-anim>risk flag &middot; retainage unreleased</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="also-built" class="section-1200">
-  <span class="eyebrow">Also built</span>
-  <hr class="divider">
-  <div class="also-built__grid">
-    <article class="also-built__item" id="beacon">
-      <div class="also-built__body also-built__body--no-image">
-        <p class="also-built__head"><span class="badge badge--live">● Live</span></p>
-        <h3 class="also-built__title">Beacon</h3>
-        <p>A learning dashboard where a tutoring session updates the radar that decides what a student does next. Built with Claude Code and Claude Design.</p>
-        <a href="https://angusfisher1.github.io/beacon/" target="_blank" rel="noopener">Open the prototype →</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="how-i-work" class="approach">
-  <div class="container">
-    <span class="eyebrow">How I work</span>
-    <hr class="divider">
-    <h2 class="approach__title">AI tools are in the workflow, not on the slide</h2>
-    <div class="flags">
-      <div>
-        <h3>Prototype early</h3>
-        <p>A clickable version of the argument gets in front of people while requirements are still cheap to change. That's why Beacon exists.</p>
-      </div>
-      <div>
-        <h3>Build it myself</h3>
-        <p>If an agent, a query, or a dashboard unblocks a team, I'd rather ship it than write a ticket. The support agent case above is the clearest example.</p>
-      </div>
-      <div>
-        <h3>Instrument first</h3>
-        <p>The failure log is the roadmap. I decide what gets counted, and where it lands, before anything goes live.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="background" class="section-1200">
-  <span class="eyebrow">Background</span>
-  <hr class="divider">
-  <div class="background-grid">
-    <div>
-      <p class="bio__lede">I came into product through the support queue, then product analyst, then PM, with a computer science degree underneath it. Before software, I coached track and field throwing events at elite and Olympic levels: developing athletes over multi-year arcs, then calling technical corrections in real time on a competition day, when the result is public and the margin for error is gone.</p>
-    </div>
-    <div class="background-media">
-      <div class="background-media__photo">
-        <img src="img/coaching.JPG" alt="Coaching a throws event at a USATF competition" width="1400" height="933" loading="lazy">
-      </div>
-      <div class="profile-card">
-        <p class="profile-card__label">Profile</p>
-        <table class="table">
-          <tbody>
-            <tr><td>Now</td><td>Product Manager, B2B SaaS</td></tr>
-            <tr><td>Path</td><td>Support → Analyst → PM</td></tr>
-            <tr><td>Study</td><td>Computer Science</td></tr>
-            <tr><td>Domains</td><td>AI-native · Construction/AEC &amp; legal tech</td></tr>
-            <tr><td>Prior</td><td>Elite throws coach (track &amp; field, Olympic level)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
+  <p class="lbl home__note">The Groundwork lab uses fictional names, companies and amounts. The case study describes my own work.</p>
+</main>
 
 <footer class="site-footer">
-  <div class="container">
-    <h2 class="site-footer__title">Hiring for a product role? Let's talk specifics.</h2>
-    <p class="site-footer__note">Looking for AI PM roles at Series B to D AI-native companies, and at construction, AEC, and legal tech teams where documents are the product. The best first conversation starts with what you're building and what's in the way.</p>
-    <a class="btn btn-primary btn-link footer-email" href="mailto:anguswfisher@gmail.com">anguswfisher@gmail.com</a>
-    <p class="footer-links--text">
-      <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-      <span aria-hidden="true">·</span>
-      <a href="https://www.linkedin.com/in/anguswfisher" target="_blank" rel="noopener">LinkedIn</a>
-      <span aria-hidden="true">·</span>
-      <a href="https://github.com/AngusFisher1" target="_blank" rel="noopener">GitHub</a>
-      <span aria-hidden="true">·</span>
-      <a href="https://github.com/anguswfisher/paysimple" target="_blank" rel="noopener">PaySimple code</a>
-    </p>
+  <div class="wrap site-footer__row">
+    <span class="lbl">Angus Fisher · Product Manager</span>
+    <nav aria-label="Footer">
+      <a href="#work">Work</a>
+      <a href="how-i-work/">How I work</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
 </footer>
-
-<div class="cmdk-backdrop" id="cmdk-backdrop" hidden role="dialog" aria-modal="true" aria-label="Command palette">
-  <div class="cmdk">
-    <input class="cmdk__input" id="cmdk-input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false">
-    <ul class="cmdk__list" id="cmdk-list">
-      <li><button type="button" data-href="#case-pay-app">Go to: Pay application rebuild</button></li>
-      <li><button type="button" data-href="#case-doc-intelligence">Go to: Document extraction for migration</button></li>
-      <li><button type="button" data-href="#case-support-agent">Go to: Internal support agent</button></li>
-      <li><button type="button" data-href="#case-paysimple">Go to: PaySimple</button></li>
-      <li><button type="button" data-href="#beacon">Go to: Beacon (also built)</button></li>
-      <li><button type="button" data-href="#how-i-work">Go to: How I work</button></li>
-      <li><button type="button" data-href="#background">Go to: Background</button></li>
-      <li><button type="button" data-href="https://angusfisher1.github.io/beacon/" data-external="1">Open: Beacon (live demo) <span class="text-muted">↗</span></button></li>
-      <li><button type="button" data-href="assets/resume.pdf" data-external="1">Open: Resume (PDF) <span class="text-muted">↗</span></button></li>
-      <li><button type="button" data-href="https://www.linkedin.com/in/anguswfisher" data-external="1">Open: LinkedIn <span class="text-muted">↗</span></button></li>
-      <li><button type="button" data-href="https://github.com/AngusFisher1" data-external="1">Open: GitHub <span class="text-muted">↗</span></button></li>
-      <li><button type="button" data-href="https://github.com/anguswfisher/paysimple" data-external="1">Open: PaySimple repository <span class="text-muted">↗</span></button></li>
-      <li><button type="button" data-href="mailto:anguswfisher@gmail.com" data-external="1">Open: Email <span class="text-muted">↗</span></button></li>
-    </ul>
-  </div>
-</div>
-
-<script src="site.js" defer></script>
 </body>
 </html>
