@@ -94,9 +94,6 @@ h1, h2, h3, p, dl, dd, figure, ol, ul { margin: 0; }
 /* Placeholder highlight. Every .ph in the markup has a TODO comment next to it. */
 .ph { background: var(--ph-bg); color: var(--ph-ink); padding: 0 4px; font-weight: 600; }
 
-/* Links whose destination isn't decided yet (Groundwork lab pages).
-   TODO: replace href="#todo-groundwork-lab" with the real URL, then delete this rule. */
-[data-todo] { outline: 2px dashed var(--ph-ink); outline-offset: 2px; }
 
 /* ------------------------------------------------------------------ */
 /* Skip link                                                           */
@@ -264,8 +261,8 @@ a.tag:hover { background: var(--green-hover); color: #fff; }
 /* Shared motion                                                       */
 /* Each page has one motion moment. It plays once on load, then holds. */
 /* ------------------------------------------------------------------ */
-@keyframes up   { from { opacity: 0; transform: translateY(14px); } }
-@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes up   { from { opacity: 0.01; transform: translateY(14px); } }
+@keyframes rise { from { opacity: 0.01; transform: translateY(10px); } }
 @keyframes tg   { from { opacity: 0; transform: translateY(8px); } }
 @keyframes pt   { from { opacity: 0; transform: scale(0); } }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
