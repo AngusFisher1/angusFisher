@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study · Document Intelligence import</title>
+<meta name="description" content="Customers moving to a new platform had active projects stuck inside signed PDF pay applications. I led the evaluation, build and rollout of an AI extraction feature so they could import those PDFs instead of re-keying every number.">
+<meta property="og:title" content="Turning finalized PDFs back into live projects">
+<meta property="og:image" content="https://angusfisher1.github.io/angusFisher/img/og-card.jpg">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..700&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="../../js/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="wordmark" href="../../">Angus Fisher</a>
+    <span class="site-header__spacer"></span>
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="../../#work">Work</a>
+      <a href="../../how-i-work/">How I work</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+    <!-- TODO: point Resume at the resume PDF once it's ready -->
+    <a class="btn btn--primary btn--sm" href="../../#contact">Resume</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 4h14M1 8h14M1 12h14" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+      Menu
+    </button>
+  </div>
+</header>
+
+<main id="main" class="wrap wrap--narrow case">
+
+  <section class="case__hero" aria-labelledby="case-title">
+    <p class="lbl">Case study · AIA Contract Documents · 2025–26</p>
+    <h1 id="case-title">Turning finalized PDFs back into live projects</h1>
+    <p class="case__lede">Customers moving to a new platform had active projects stuck inside signed PDF pay applications. I led the evaluation, build and rollout of an AI extraction feature so they could import those PDFs instead of re-keying every number.</p>
+    <dl class="case__meta">
+      <div><dt>Role</dt><dd>Product Manager, owner of the epic</dd></div>
+      <div><dt>Scope</dt><dd>Business case → evaluation → rollout</dd></div>
+      <div><dt>Stack</dt><dd>Azure Document Intelligence</dd></div>
+      <div><dt>Timeline</dt><dd class="num">May 2025 → Feb 2026</dd></div>
+    </dl>
+  </section>
+
+  <figure class="xfig">
+    <figcaption class="xfig__head"><span class="lbl" style="color: var(--ink)">Illustration · PDF in, structured fields out</span><span class="lbl">Sample values, not customer data</span></figcaption>
+    <div class="xfig__stage" aria-hidden="true">
+
+      <div class="xdoc">
+        <div class="xdoc__title"><span>APPLICATION FOR PAYMENT</span><span>SIGNED PDF</span></div>
+        <div class="xdoc__bars"><span></span><span></span><span style="width: 70%"></span><span style="width: 60%"></span></div>
+        <div class="xdoc__rows">
+          <div><span>1. Original contract sum</span><span class="v">1,842,000.00<span class="box" style="animation-delay: .7s"></span></span></div>
+          <div><span>2. Net change by CO</span><span class="v">18,300.00<span class="box" style="animation-delay: 1.1s"></span></span></div>
+          <div><span>4. Completed &amp; stored</span><span class="v">1,243,225.00<span class="box" style="animation-delay: 1.6s"></span></span></div>
+          <div><span>5. Retainage</span><span class="v">64,961.25<span class="box" style="animation-delay: 2s"></span></span></div>
+          <div><span>7. Previous certificates</span><span class="v">674,046.00<span class="box" style="animation-delay: 2.5s"></span></span></div>
+          <div class="total"><span>8. Payment due</span><span class="v">504,217.75<span class="box" style="animation-delay: 2.9s"></span></span></div>
+        </div>
+        <div class="xdoc__sign"><div></div><div></div></div>
+        <span class="scan"></span>
+      </div>
+
+      <svg class="xarrow" width="120" height="60" viewBox="0 0 120 60">
+        <path d="M4 30H104" fill="none" stroke="#00875a" stroke-width="2" stroke-dasharray="4 6"/>
+        <path d="M100 22l12 8-12 8" fill="none" stroke="#00875a" stroke-width="2"/>
+        <text x="54" y="16" text-anchor="middle" font-family="Archivo, sans-serif" font-size="9.5" letter-spacing="0.06em" fill="#3b414a">EXTRACTION</text>
+      </svg>
+
+      <div class="xout">
+        <div class="xout__head"><span>Extracted fields</span><span>illustrative</span></div>
+        <div class="xout__rows">
+          <div class="out" style="animation-delay: .9s"><span class="k">Original contract sum</span><span>1,842,000.00</span></div>
+          <div class="out" style="animation-delay: 1.3s"><span class="k">Net change by CO</span><span>18,300.00</span></div>
+          <div class="out" style="animation-delay: 1.8s"><span class="k">Completed &amp; stored</span><span>1,243,225.00</span></div>
+          <div class="out" style="animation-delay: 2.2s"><span class="k">Retainage</span><span>64,961.25</span></div>
+          <div class="out" style="animation-delay: 2.7s"><span class="k">Previous certificates</span><span>674,046.00</span></div>
+          <div class="out total" style="animation-delay: 3.1s"><span>Payment due</span><span>504,217.75</span></div>
+          <div class="out confirm" style="animation-delay: 3.5s"><span>Names and addresses</span><span>user confirms</span></div>
+        </div>
+      </div>
+
+    </div>
+  </figure>
+
+  <section class="sec" aria-labelledby="s-problem">
+    <header><h2 id="s-problem">The problem</h2></header>
+    <div>
+      <p class="sec__lead">Customers moving from ACD5 to the new platform couldn't bring their finished pay applications with them.</p>
+      <p>The numbers lived in signed PDFs. Anyone mid-project faced re-entering contract sums, change orders and retainage by hand before they could bill the next period, which made switching in the middle of a job a hard sell. In May 2025 I wrote the business case that framed this as the main blocker to moving active work.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="s-approach">
+    <header><h2 id="s-approach">Choosing the approach</h2></header>
+    <div>
+      <p>I evaluated a few routes, including plain OCR and reading the PDFs directly, before recommending Azure Document Intelligence. These numbers end up on payment requests, so the accuracy bar was high. I also wanted something the team could keep improving without a developer for every change.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="s-decisions">
+    <header><h2 id="s-decisions">Decisions that shaped it</h2></header>
+    <div class="items">
+      <div class="item"><h3>Fit the models to the forms customers actually use</h3><p>We trained custom models on real pay application layouts instead of relying on a general-purpose extractor. Narrower, but much more dependable on the documents that mattered.</p></div>
+      <div class="item"><h3>Keep a person in the loop where the model is weakest</h3><p>For fields that vary a lot from document to document, the user confirms or corrects the value. That kept scope realistic and put human judgment exactly where extraction was least reliable.</p></div>
+      <div class="item"><h3>Train and test on real documents</h3><p>I put together the training and test material myself and pushed back whenever results were inconsistent, rather than accepting a demo that only worked on clean samples.</p></div>
+      <div class="item"><h3>Roll out in stages</h3><p>We validated the feature in production behind flags with a small internal group before turning it on for customers, and kept working the defect list with engineering after launch.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="s-outcome">
+    <header><h2 id="s-outcome">Outcome</h2></header>
+    <div>
+      <p class="sec__lead">The import went live for all users in February 2026.</p>
+      <p>Customers mid-project can now continue a pay application on the new platform from a signed ACD5 PDF instead of re-keying it.</p>
+      <p>What I can't show is usage. We shipped without tracking import attempts, so adoption and time saved were never measured. If I ran it again, instrumentation would be in the launch scope from day one.</p>
+    </div>
+  </section>
+
+  <section class="takeaway" aria-labelledby="s-takeaway">
+    <h2 id="s-takeaway" class="lbl">What I'd tell the next team</h2>
+    <p class="takeaway__quote">Document extraction models don't generalize from narrow training. They hold up when layouts match what they learned, and break when the structure varies.</p>
+    <p class="takeaway__note">That's why we trained on the forms customers actually used, and kept a person in the loop on the fields that vary most.</p>
+  </section>
+
+  <div class="case__end">
+    <!-- TODO: Groundwork lab URL (comp: Main page). Not built in this repo. -->
+    <a class="btn" href="#todo-groundwork-lab" data-todo>Explore the UI lab <span class="go" aria-hidden="true">→</span></a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__row">
+    <span class="lbl">Angus Fisher · Product Manager</span>
+    <nav aria-label="Footer">
+      <a href="../../#work">Work</a>
+      <a href="../../how-i-work/">How I work</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
