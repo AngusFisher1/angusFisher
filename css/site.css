@@ -245,7 +245,7 @@ a.tag:hover { background: var(--green-hover); color: #fff; }
   .site-header { position: sticky; }
 }
 @media (max-width: 760px) {
-  html:not(.js) .site-header__row { height: auto; flex-wrap: wrap; padding: 10px 0; }
+  html:not(.js) .site-header__row { height: auto; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
 }
 
 /* ------------------------------------------------------------------ */
@@ -253,7 +253,7 @@ a.tag:hover { background: var(--green-hover); color: #fff; }
 /* ------------------------------------------------------------------ */
 .site-footer { border-top: 2px solid var(--ink); }
 .site-footer__row {
-  padding: 24px 0 40px;
+  padding-top: 24px; padding-bottom: 40px;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px;
 }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 600; }

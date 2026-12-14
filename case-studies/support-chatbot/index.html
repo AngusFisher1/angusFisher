@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internal AI support agent · Angus Fisher</title>
+<meta name="description" content="Support agents were the search interface for questions the documentation already answered.">
+<meta property="og:title" content="Internal AI support agent">
+<meta property="og:image" content="https://angusfisher1.github.io/angusFisher/img/og-card.jpg">
+<link rel="icon" type="image/svg+xml" href="../../img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..700&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="../../js/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="wordmark" href="../../">Angus Fisher</a>
+    <span class="site-header__spacer"></span>
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="../../#work">Work</a>
+      <a href="../../how-i-work/">How I work</a>
+      <a href="../../#about">About</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+    <!-- TODO: point Resume at the resume PDF once it's ready -->
+    <a class="btn btn--primary btn--sm" href="../../#contact">Resume</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 4h14M1 8h14M1 12h14" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+      Menu
+    </button>
+  </div>
+</header>
+
+<!-- Copy carried over verbatim from the previous site's "Internal AI support agent" case. -->
+<main id="main" class="wrap wrap--narrow case">
+
+  <section class="case__hero" aria-labelledby="case-title">
+    <p class="lbl">Case study · Internal</p>
+    <h1 id="case-title">Internal AI support agent</h1>
+    <dl class="case__meta">
+      <div><dt>Role</dt><dd>Owner, end to end</dd></div>
+      <div><dt>Context</dt><dd>regulated document domain, B2B SaaS</dd></div>
+    </dl>
+  </section>
+
+  <div class="table-scroll">
+    <table class="data-table">
+      <caption class="visually-hidden">Intent taxonomy</caption>
+      <thead>
+        <tr><th scope="col">Intent type</th><th scope="col">Source of truth</th><th scope="col">Resolution path</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>High-volume factual questions</td><td>One owned policy source</td><td>Self-serve, cited</td></tr>
+        <tr><td>Scope questions (which one applies)</td><td>Curated decision guide</td><td>Guided, scope-bounded</td></tr>
+        <tr><td>Account and access questions</td><td>Support knowledge base</td><td>Self-serve; exceptions escalate</td></tr>
+        <tr><td>Requires legal interpretation</td><td>None, by design</td><td>Explicit refusal → human</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="sec" aria-labelledby="s-problem">
+    <header><h2 id="s-problem">Problem</h2></header>
+    <div>
+      <p>Support agents were the search interface for questions the documentation already answered. The same forty or so questions arrived in a hundred phrasings, and every repeat pulled a subject matter expert away from work only they could do. I clustered a real ticket sample by what the resolution actually required, wrote the refusal path for anything needing legal interpretation, and ran a weekly triage on what the taxonomy didn't yet cover.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="s-outcome">
+    <header><h2 id="s-outcome">Outcome</h2></header>
+    <div>
+      <p>No shareable numbers on this one. What matters more: an agent that's confidently wrong costs more than one that defers. Before launch, I wanted "correct" defined, and every refusal written as deliberately as every answer.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="s-routing">
+    <header><h2 id="s-routing">Intent routing</h2></header>
+    <div>
+      <figure class="route">
+        <div class="route__head lbl" aria-hidden="true"><span>Intent</span><span></span><span>Resolution path</span></div>
+        <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px">
+          <li class="route__row"><span class="route__cell">how-to</span><span class="route__line" aria-hidden="true"></span><span class="route__cell route__cell--go"><span class="visually-hidden">routes to </span>answer from docs</span></li>
+          <li class="route__row"><span class="route__cell">config / settings</span><span class="route__line" aria-hidden="true"></span><span class="route__cell route__cell--go"><span class="visually-hidden">routes to </span>answer from docs</span></li>
+          <li class="route__row"><span class="route__cell">account / billing</span><span class="route__line route__line--dim" aria-hidden="true"></span><span class="route__cell route__cell--defer"><span class="visually-hidden">routes to </span>defer to human</span></li>
+          <li class="route__row"><span class="route__cell">unmatched</span><span class="route__line route__line--dim" aria-hidden="true"></span><span class="route__cell route__cell--defer"><span class="visually-hidden">routes to </span>defer to human</span></li>
+        </ul>
+        <figcaption class="route__caption">No path answers without a source. Deferral is a designed outcome, not a failure state.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="case__end">
+    <a class="btn" href="../../#work"><span aria-hidden="true">←</span> Back to selected work</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__row">
+    <span class="lbl">Angus Fisher · Product Manager</span>
+    <nav aria-label="Footer">
+      <a href="../../#work">Work</a>
+      <a href="../../how-i-work/">How I work</a>
+      <a href="../../#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
