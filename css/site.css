@@ -155,6 +155,21 @@ h1, h2, h3, p, dl, dd, figure, ol, ul { margin: 0; }
 .card__art--ink { background: var(--ink); color: #fff; }
 .card__art--soft { background: var(--green-soft); }
 .card__art--plain { background: var(--surface); border-bottom: 1px solid var(--rule); }
+.card__art-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.card__art-metric { font-size: 13px; font-weight: 600; color: var(--green-hover); }
+
+/* Process card mini chart: open questions falling from problem to handoff */
+.mini-chart__plot { position: relative; height: 60px; margin: 20px 6px 0; border-bottom: 1px solid var(--rule); }
+.mini-chart__plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.mini-chart__dot {
+  position: absolute; left: 0; top: 4px; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--ink); transform: translate(-50%, -50%);
+}
+.mini-chart__dot--end { left: 100%; top: 56px; width: 14px; height: 14px; background: var(--green-bright); border: 3px solid var(--surface); }
+.mini-chart__v { position: absolute; font-size: 14px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.mini-chart__v--start { left: -6px; top: -20px; }
+.mini-chart__v--end { right: -6px; top: 34px; color: var(--green-hover); }
+.mini-chart__axis { display: flex; justify-content: space-between; margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--ink-3); }
 .card__art-title { font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
 .card__body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .card__body h3 { font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; }
